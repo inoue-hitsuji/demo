@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>船舶位置追跡ダッシュボード</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚢 船舶位置追跡ダッシュボード</h1>
+            <div class="status-indicator">
+                <span class="status-dot active"></span>
+                <span>リアルタイム更新中</span>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <aside class="ship-list-panel">
+                <h2>船舶一覧</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="船舶名で検索...">
+                </div>
+                <ul id="shipList" class="ship-list">
+                    <!-- 船舶リストはJavaScriptで動的に生成 -->
+                </ul>
+            </aside>
+
+            <main class="main-content">
+                <div class="ship-details" id="shipDetails">
+                    <div class="welcome-message">
+                        <h2>船舶を選択してください</h2>
+                        <p>左側のリストから船舶を選択すると、詳細情報が表示されます。</p>
+                    </div>
+                </div>
+
+                <div class="map-container" id="mapContainer">
+                    <div class="map" id="map">
+                        <div class="map-grid"></div>
+                        <div class="ship-markers" id="shipMarkers"></div>
+                    </div>
+                    <div class="map-legend">
+                        <h3>凡例</h3>
+                        <div class="legend-item">
+                            <span class="legend-dot in-port"></span>
+                            <span>入港中</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot at-sea"></span>
+                            <span>航行中</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot maintenance"></span>
+                            <span>整備中</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
