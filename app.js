@@ -1,5 +1,5 @@
 // 船舶データのサンプル
-const shipsData = [
+let shipsData = [
     {
         id: 1,
         name: 'マリンブルー号',
