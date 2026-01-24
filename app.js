@@ -19,7 +19,7 @@ let shipsData = [
         status: 'in-port',
         position: { x: 70, y: 25 },
         speed: 0,
-        course: 0,
+        course: null,
         destination: '東京港',
         eta: '-',
         cargo: '乗客 850名'
@@ -43,7 +43,7 @@ let shipsData = [
         status: 'maintenance',
         position: { x: 20, y: 80 },
         speed: 0,
-        course: 0,
+        course: null,
         destination: '整備ドック',
         eta: '2024-01-20 00:00',
         cargo: '-'
@@ -157,7 +157,7 @@ class ShipDashboard {
                 </div>
                 <div class="detail-card">
                     <h3>針路</h3>
-                    <div class="value">${ship.course}°</div>
+                    <div class="value">${ship.course !== null ? `${ship.course}°` : '-'}</div>
                 </div>
                 <div class="detail-card">
                     <h3>目的地</h3>
