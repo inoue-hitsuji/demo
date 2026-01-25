@@ -1,5 +1,10 @@
 {
   "devDependencies": {
     "js2mermaid": "^0.9.2"
+  },
+  "dependencies": {
+    "debug": "^4.4.3",
+    "glob": "^13.0.0",
+    "optionator": "^0.9.4"
   }
 }
